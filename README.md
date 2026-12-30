@@ -1,2 +1,2 @@
-# Linux-Deploy-Scripts
-Linux script that are setting up or installing small thing or roles like kiosk machines etc.
+# Linux-Scripts
+Here you'll find all the Linux scripts that deploy and install various tools and roles.
